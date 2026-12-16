@@ -4,7 +4,7 @@ I test new AI tools by building things you can try.
 
 Can a portrait follow your cursor? Can you drive a car through a scene just by scrolling?
 
-**[Explore my portfolio](https://sulayramos-portfolio.netlify.app/)** · [Connect on LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
+**[Explore my portfolio](https://sulayramos.com/)** · [Connect on LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
 
 ## What I’m building
 
@@ -12,7 +12,7 @@ Can a portrait follow your cursor? Can you drive a car through a scene just by s
 | --- | --- |
 | Applied AI | **Fashion Webshop** combines product photos, model imagery and AI video so you can see how a jacket moves. |
 | Creative development | **Transform in Motion** maps scrolling to a drive through the night. Scroll back and the scene reverses. |
-| Automation | **Creator Content Ecosystem** connects research, prototyping and video production. I use Playwright to repeat browser interactions and Python and FFmpeg to prepare clips for review. |
+| Automation | **AI Ecosystem** connects research, prototyping and video production. I use Playwright to repeat browser interactions and Python and FFmpeg to prepare clips for review. |
 
 ## Public code
 

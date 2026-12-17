@@ -4,7 +4,7 @@ I test new AI tools by building things you can try.
 
 Can a portrait follow your cursor? Can you drive a car through a scene just by scrolling?
 
-**[Explore my portfolio](https://sulayramos.com/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme)** · [Connect on LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
+**[Explore my portfolio](https://sulayramos.com/readme)** · [Connect on LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
 
 ## What I’m building
 

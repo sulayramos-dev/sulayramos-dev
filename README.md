@@ -1,22 +1,22 @@
 # Sulay Ramos · Creative Technologist
 
-I test new AI tools by building things you can try.
+I combine design, full-stack development and applied AI to build interactive products and the systems behind them.
 
-Can a portrait follow your cursor? Can you drive a car through a scene just by scrolling?
+In my portfolio, you can swipe through AI-animated looks or control a night drive by scrolling.
 
 **[Explore my portfolio](https://sulayramos.com/readme)** · [Connect on LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
 
-## What I’m building
+## How I build
 
-| Area | Work in progress |
+| Area | Example |
 | --- | --- |
-| Applied AI | **Fashion Webshop** combines product photos, model imagery and AI video so you can see how a jacket moves. |
-| Creative development | **Transform in Motion** maps scrolling to a drive through the night. Scroll back and the scene reverses. |
-| Automation | **AI Ecosystem** connects research, prototyping and video production. I use Playwright to repeat browser interactions and Python and FFmpeg to prepare clips for review. |
+| Interactive apps | In **Fashion Webshop**, a swipe changes the look. In **Transform in Motion**, JavaScript maps scroll position to the scene so you can drive in either direction. |
+| Backend services | For **early access**, I built a sign-up flow with Cloudflare Workers and D1. It tracks confirmations and handles unsubscribes. |
+| AI workflows | My **content workflow** connects AI-generated motion with browser capture and editing. I use Playwright to repeat interactions, then Python and FFmpeg to prepare clips for review. |
 
 ## Public code
 
-[Portfolio repository](https://github.com/sulayramos-dev/sulay-ramos-portfolio) · The earlier version of my portfolio, featuring software and operations projects.
+[Earlier portfolio](https://github.com/sulayramos-dev/sulay-ramos-portfolio) · This repository covers my earlier software and operations projects. The current interactive demos are available on my live portfolio.
 
 My background in telecom operations shaped how I build. I look for a step someone repeats, build a small working example and test where it breaks.
 
